@@ -21,3 +21,9 @@ The comparison between approaches was really helpful.
 Revisited CI/CD Basics and took better notes.
 
 Found a good resource that explained this clearly.
+
+## 2026-12-13
+
+Deep dive into OSI Model.
+
+The comparison between approaches was really helpful.
