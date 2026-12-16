@@ -177,3 +177,9 @@ Efficient for generating all primes up to a limit. Runs in O(n log log n).
 Continued learning about OpenHands.
 
 This will be useful for the upcoming project.
+
+## 2026-12-16
+
+Went through Python OOP Basics concepts and examples.
+
+Still need to work on the implementation details.
