@@ -151,3 +151,10 @@ Topics covered today:
 
 
 <!-- fixed typo -->
+
+
+## Update — 2026-12-16
+
+Topics covered today:
+- Docker Containers
+- Fibonacci
