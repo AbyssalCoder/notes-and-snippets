@@ -186,3 +186,9 @@ Still need to work on the implementation details.
 
 
 <!-- fixed typo -->
+
+## 2026-12-19
+
+Spent some time studying Continue.dev today.
+
+This was surprisingly intuitive once I understood the fundamentals.
