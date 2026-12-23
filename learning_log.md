@@ -437,3 +437,9 @@ Distribute incoming traffic across multiple servers.
 - L7: routes based on HTTP content (smarter)
 
 Tools: Nginx, HAProxy, AWS ALB/NLB
+
+## 2026-12-23
+
+Practiced REST APIs with some exercises.
+
+Understanding the 'why' behind this made everything clearer.
