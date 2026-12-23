@@ -54,3 +54,10 @@
 - Nginx docs: https://nginx.org/en/docs/
 - freeCodeCamp: https://www.freecodecamp.org/
 - Docker docs: https://docs.docker.com/
+
+## Resources — 2026-12-23
+
+### Useful links for Git Basics
+
+- LeetCode: https://leetcode.com/
+- GeeksforGeeks: https://www.geeksforgeeks.org/
