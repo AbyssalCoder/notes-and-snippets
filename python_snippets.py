@@ -195,3 +195,6 @@ print(primes)
 ```
 
 Only need to check up to √n for divisibility.
+
+
+<!-- formatting -->
